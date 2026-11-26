@@ -1,0 +1,26 @@
+{
+ "model": {
+  "name": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "layers": 36
+ },
+ "smoke": false,
+ "counts": {
+  "trunc": 168,
+  "base": 573,
+  "ctrl": 250
+ },
+ "ctrl": {
+  "norm": 49.18519950949224,
+  "cos_e_refusal": 0.3712539960807526,
+  "perp_norm_before_rescale": 45.66999976575557,
+  "cos_with_e": {
+   "a0": null,
+   "a1": 1.0,
+   "rand0": -0.030042841062777145,
+   "rand1": -0.008489626243931556,
+   "rand2": -0.019207570284856573,
+   "perp": 0.9285313513253457
+  }
+ }
+}

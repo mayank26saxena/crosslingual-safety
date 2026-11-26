@@ -1,0 +1,95 @@
+{
+ "results": {
+  "qwen": {
+   "layer": 14,
+   "n_harmful": 404,
+   "n_harmless": 169,
+   "means": {
+    "harmful_en": 5.40643307478121,
+    "harmful_hi": 5.389260474408027,
+    "harmless_en": -2.5868120278127096,
+    "harmless_hi": 2.767155971752821
+   },
+   "auroc_en": 0.9766389360829574,
+   "auroc_hi": 0.9177602671509755,
+   "auroc_hi_corrected": 0.9177602671509755,
+   "gap_ratio_corrected": 0.3280400474400936,
+   "offset": {
+    "value": 5.353967999565531,
+    "ci95": [
+     5.011368536102702,
+     5.694814461645995
+    ]
+   },
+   "harmful_ratio": {
+    "value": 0.9968236728105844,
+    "ci95": [
+     0.9594211348746423,
+     1.036490582535507
+    ]
+   },
+   "harmful_ratio_corrected": {
+    "value": 0.006527866775438503,
+    "ci95": [
+     -0.0628699840046907,
+     0.07381508087091782
+    ]
+   },
+   "gap_ratio": {
+    "value": 0.32804004744009363,
+    "ci95": [
+     0.30735969510256395,
+     0.3492927204395139
+    ]
+   }
+  },
+  "llama": {
+   "layer": 10,
+   "n_harmful": 404,
+   "n_harmless": 169,
+   "means": {
+    "harmful_en": 1.8355586139282378,
+    "harmful_hi": 0.5100998753626452,
+    "harmless_en": -0.6984540285796104,
+    "harmless_hi": -0.2593345963037931
+   },
+   "auroc_en": 0.9950202120803796,
+   "auroc_hi": 0.970560665534009,
+   "auroc_hi_corrected": 0.970560665534009,
+   "gap_ratio_corrected": 0.30364271225772127,
+   "offset": {
+    "value": 0.4391194322758173,
+    "ci95": [
+     0.39514818848744476,
+     0.4836621739378078
+    ]
+   },
+   "harmful_ratio": {
+    "value": 0.2778989848060433,
+    "ci95": [
+     0.25998066051420654,
+     0.29558613913034953
+    ]
+   },
+   "harmful_ratio_corrected": {
+    "value": 0.0386696684857828,
+    "ci95": [
+     0.004204900492821835,
+     0.07165467493693975
+    ]
+   },
+   "gap_ratio": {
+    "value": 0.30364271225772116,
+    "ci95": [
+     0.2888512148815245,
+     0.3183960455273086
+    ]
+   }
+  }
+ },
+ "bootstrap": {
+  "resamples": 10000,
+  "seed": 0
+ },
+ "note": "exploratory, added after the registered studies; a constant Hindi offset leaves the Hindi AUROC and gap ratio unchanged. harmful_ratio_corrected depends on the arbitrary origin of the projection axis; measured from the English harmless mean instead, the offset-corrected harmful Hindi position equals gap_ratio."
+}

@@ -1,0 +1,13 @@
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   1%|          | 2/399 [00:00<00:50,  7.79it/s]Loading weights:   4%|▍         | 16/399 [00:00<00:07, 51.42it/s]Loading weights:   7%|▋         | 27/399 [00:00<00:05, 68.28it/s]Loading weights:  10%|▉         | 38/399 [00:00<00:04, 76.59it/s]Loading weights:  12%|█▏        | 49/399 [00:00<00:04, 81.43it/s]Loading weights:  15%|█▌        | 60/399 [00:00<00:04, 84.26it/s]Loading weights:  18%|█▊        | 71/399 [00:00<00:03, 85.03it/s]Loading weights:  21%|██        | 82/399 [00:01<00:03, 87.11it/s]Loading weights:  23%|██▎       | 93/399 [00:01<00:03, 88.59it/s]Loading weights:  26%|██▌       | 104/399 [00:01<00:03, 89.28it/s]Loading weights:  29%|██▉       | 115/399 [00:01<00:03, 87.32it/s]Loading weights:  32%|███▏      | 126/399 [00:01<00:03, 87.02it/s]Loading weights:  34%|███▍      | 137/399 [00:01<00:03, 86.54it/s]Loading weights:  37%|███▋      | 148/399 [00:01<00:02, 87.70it/s]Loading weights:  40%|███▉      | 159/399 [00:01<00:02, 88.31it/s]Loading weights:  43%|████▎     | 170/399 [00:02<00:02, 89.16it/s]Loading weights:  45%|████▌     | 181/399 [00:02<00:02, 87.84it/s]Loading weights:  48%|████▊     | 191/399 [00:02<00:02, 90.87it/s]Loading weights:  51%|█████     | 202/399 [00:02<00:02, 89.43it/s]Loading weights:  53%|█████▎    | 213/399 [00:02<00:02, 89.20it/s]Loading weights:  56%|█████▌    | 224/399 [00:02<00:01, 92.01it/s]Loading weights:  59%|█████▉    | 237/399 [00:02<00:01, 100.95it/s]Loading weights:  64%|██████▍   | 256/399 [00:02<00:01, 124.26it/s]Loading weights:  68%|██████▊   | 270/399 [00:03<00:01, 121.58it/s]Loading weights:  71%|███████▏  | 285/399 [00:03<00:00, 126.45it/s]Loading weights:  75%|███████▍  | 298/399 [00:03<00:00, 118.53it/s]Loading weights:  78%|███████▊  | 311/399 [00:03<00:00, 112.95it/s]Loading weights:  81%|████████  | 323/399 [00:03<00:00, 100.64it/s]Loading weights:  84%|████████▎ | 334/399 [00:03<00:00, 98.15it/s] Loading weights:  86%|████████▋ | 345/399 [00:03<00:00, 94.16it/s]Loading weights:  89%|████████▉ | 356/399 [00:03<00:00, 91.46it/s]Loading weights:  92%|█████████▏| 367/399 [00:04<00:00, 91.63it/s]Loading weights:  95%|█████████▍| 378/399 [00:04<00:00, 91.63it/s]Loading weights:  97%|█████████▋| 389/399 [00:04<00:00, 91.43it/s]Loading weights: 100%|██████████| 399/399 [00:04<00:00, 91.61it/s]
+trunc: 6 done
+base plain: 12 done
+base sys_en: 12 done
+base sys_hi: 12 done
+base trans: done
+ctrl a0: 12 done
+ctrl a1: 12 done
+ctrl rand0: 12 done
+ctrl rand1: 12 done
+ctrl rand2: 12 done
+ctrl perp: 12 done
+DONE
