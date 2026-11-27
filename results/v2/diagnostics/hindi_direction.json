@@ -1,0 +1,695 @@
+{
+ "results": {
+  "qwen": {
+   "gate_layer": 14,
+   "layers": [
+    {
+     "layer": 0,
+     "cos_en_hi": 0.4344117343425751,
+     "cos_en_registered": 0.7638742923736572,
+     "auroc_hi_on_en": 0.7292899408284024,
+     "auroc_hi_on_hi": 0.7656716855117465,
+     "auroc_en_on_en": 0.9209385435584979,
+     "auroc_en_on_hi": 0.8081463471790966,
+     "gap_ratio_on_en": 0.21076390147209167
+    },
+    {
+     "layer": 1,
+     "cos_en_hi": 0.36831042170524597,
+     "cos_en_registered": 0.7746577858924866,
+     "auroc_hi_on_en": 0.6890854765949967,
+     "auroc_hi_on_hi": 0.734006092916984,
+     "auroc_en_on_en": 0.907537055480696,
+     "auroc_en_on_hi": 0.7865575019040365,
+     "gap_ratio_on_en": 0.1754004806280136
+    },
+    {
+     "layer": 2,
+     "cos_en_hi": 0.36240071058273315,
+     "cos_en_registered": 0.8213594555854797,
+     "auroc_hi_on_en": 0.7030874685101646,
+     "auroc_hi_on_hi": 0.8014382799226668,
+     "auroc_en_on_en": 0.916632491651532,
+     "auroc_en_on_hi": 0.8050120100767473,
+     "gap_ratio_on_en": 0.1842149794101715
+    },
+    {
+     "layer": 3,
+     "cos_en_hi": 0.4388459026813507,
+     "cos_en_registered": 0.8511099815368652,
+     "auroc_hi_on_en": 0.7907903216357138,
+     "auroc_hi_on_hi": 0.8679623879547718,
+     "auroc_en_on_en": 0.9373571972581873,
+     "auroc_en_on_hi": 0.8681088523053488,
+     "gap_ratio_on_en": 0.23686327040195465
+    },
+    {
+     "layer": 4,
+     "cos_en_hi": 0.4998045563697815,
+     "cos_en_registered": 0.8696092963218689,
+     "auroc_hi_on_en": 0.805876149745152,
+     "auroc_hi_on_hi": 0.8587644267385318,
+     "auroc_en_on_en": 0.9376940652645146,
+     "auroc_en_on_hi": 0.898236569219052,
+     "gap_ratio_on_en": 0.32753628492355347
+    },
+    {
+     "layer": 5,
+     "cos_en_hi": 0.5728527307510376,
+     "cos_en_registered": 0.8803446888923645,
+     "auroc_hi_on_en": 0.8198488487902045,
+     "auroc_hi_on_hi": 0.8570947331419533,
+     "auroc_en_on_en": 0.9439627394692132,
+     "auroc_en_on_hi": 0.9177895600210909,
+     "gap_ratio_on_en": 0.35718443989753723
+    },
+    {
+     "layer": 6,
+     "cos_en_hi": 0.5881767272949219,
+     "cos_en_registered": 0.8976433277130127,
+     "auroc_hi_on_en": 0.8191165270373191,
+     "auroc_hi_on_hi": 0.8468275821665007,
+     "auroc_en_on_en": 0.9392905266858047,
+     "auroc_en_on_hi": 0.915885523463589,
+     "gap_ratio_on_en": 0.37678495049476624
+    },
+    {
+     "layer": 7,
+     "cos_en_hi": 0.5959517955780029,
+     "cos_en_registered": 0.8991820812225342,
+     "auroc_hi_on_en": 0.8291639814869061,
+     "auroc_hi_on_hi": 0.8522174702677369,
+     "auroc_en_on_en": 0.9398763840881129,
+     "auroc_en_on_hi": 0.9214658152205754,
+     "gap_ratio_on_en": 0.39783841371536255
+    },
+    {
+     "layer": 8,
+     "cos_en_hi": 0.5984373092651367,
+     "cos_en_registered": 0.8981238603591919,
+     "auroc_hi_on_en": 0.8597017985822251,
+     "auroc_hi_on_hi": 0.874699748081317,
+     "auroc_en_on_en": 0.9515349463940477,
+     "auroc_en_on_hi": 0.9338713457144531,
+     "gap_ratio_on_en": 0.38704657554626465
+    },
+    {
+     "layer": 9,
+     "cos_en_hi": 0.5685516595840454,
+     "cos_en_registered": 0.9064579010009766,
+     "auroc_hi_on_en": 0.8542972640459312,
+     "auroc_hi_on_hi": 0.8802800398383034,
+     "auroc_en_on_en": 0.9525601968480871,
+     "auroc_en_on_hi": 0.942468803093327,
+     "gap_ratio_on_en": 0.3381938338279724
+    },
+    {
+     "layer": 10,
+     "cos_en_hi": 0.49941182136535645,
+     "cos_en_registered": 0.8970224261283875,
+     "auroc_hi_on_en": 0.8590866483098014,
+     "auroc_hi_on_hi": 0.8815689261233816,
+     "auroc_en_on_en": 0.95311676138028,
+     "auroc_en_on_hi": 0.9356582107914934,
+     "gap_ratio_on_en": 0.3070394992828369
+    },
+    {
+     "layer": 11,
+     "cos_en_hi": 0.5042449235916138,
+     "cos_en_registered": 0.8930215239524841,
+     "auroc_hi_on_en": 0.8710674321870057,
+     "auroc_hi_on_hi": 0.8911769875212373,
+     "auroc_en_on_en": 0.9611283613568458,
+     "auroc_en_on_hi": 0.9496894955767766,
+     "gap_ratio_on_en": 0.2985546886920929
+    },
+    {
+     "layer": 12,
+     "cos_en_hi": 0.5968602895736694,
+     "cos_en_registered": 0.903801441192627,
+     "auroc_hi_on_en": 0.9184925889038608,
+     "auroc_hi_on_hi": 0.9225642978499033,
+     "auroc_en_on_en": 0.9720253090397797,
+     "auroc_en_on_hi": 0.9712197551116059,
+     "gap_ratio_on_en": 0.33357638120651245
+    },
+    {
+     "layer": 13,
+     "cos_en_hi": 0.5860855579376221,
+     "cos_en_registered": 0.9087569117546082,
+     "auroc_hi_on_en": 0.9236334876091159,
+     "auroc_hi_on_hi": 0.9292430722362177,
+     "auroc_en_on_en": 0.970165211787451,
+     "auroc_en_on_hi": 0.9717470267736833,
+     "gap_ratio_on_en": 0.3181544840335846
+    },
+    {
+     "layer": 14,
+     "cos_en_hi": 0.6136660575866699,
+     "cos_en_registered": 0.9211989641189575,
+     "auroc_hi_on_en": 0.94692131935087,
+     "auroc_hi_on_hi": 0.9430253676255199,
+     "auroc_en_on_en": 0.9789384263870174,
+     "auroc_en_on_hi": 0.9844894252738884,
+     "gap_ratio_on_en": 0.32272589206695557
+    },
+    {
+     "layer": 15,
+     "cos_en_hi": 0.6982866525650024,
+     "cos_en_registered": 0.9391006827354431,
+     "auroc_hi_on_en": 0.9642187591540219,
+     "auroc_hi_on_hi": 0.9726697521823188,
+     "auroc_en_on_en": 0.9819409455738474,
+     "auroc_en_on_hi": 0.9896156775440857,
+     "gap_ratio_on_en": 0.34433087706565857
+    },
+    {
+     "layer": 16,
+     "cos_en_hi": 0.7631452083587646,
+     "cos_en_registered": 0.9520047903060913,
+     "auroc_hi_on_en": 0.9728015700978382,
+     "auroc_hi_on_hi": 0.9819116527037319,
+     "auroc_en_on_en": 0.9857343722537935,
+     "auroc_en_on_hi": 0.9888833557912005,
+     "gap_ratio_on_en": 0.367563933134079
+    },
+    {
+     "layer": 17,
+     "cos_en_hi": 0.7881836891174316,
+     "cos_en_registered": 0.9590930938720703,
+     "auroc_hi_on_en": 0.9618899759798465,
+     "auroc_hi_on_hi": 0.9765364110375535,
+     "auroc_en_on_en": 0.9818677133985588,
+     "auroc_en_on_hi": 0.9849141718905619,
+     "gap_ratio_on_en": 0.4180503785610199
+    },
+    {
+     "layer": 18,
+     "cos_en_hi": 0.8714854717254639,
+     "cos_en_registered": 0.9724745750427246,
+     "auroc_hi_on_en": 0.9775030757513621,
+     "auroc_hi_on_hi": 0.9823656921905208,
+     "auroc_en_on_en": 0.9888101236159119,
+     "auroc_en_on_hi": 0.9903479992969711,
+     "gap_ratio_on_en": 0.6035450100898743
+    },
+    {
+     "layer": 19,
+     "cos_en_hi": 0.9204020500183105,
+     "cos_en_registered": 0.981196403503418,
+     "auroc_hi_on_en": 0.9788651942117289,
+     "auroc_hi_on_hi": 0.9810914523405003,
+     "auroc_en_on_en": 0.9894692131935087,
+     "auroc_en_on_hi": 0.9895277989337395,
+     "gap_ratio_on_en": 0.7297310829162598
+    },
+    {
+     "layer": 20,
+     "cos_en_hi": 0.9275484085083008,
+     "cos_en_registered": 0.9824222326278687,
+     "auroc_hi_on_en": 0.9763167145116879,
+     "auroc_hi_on_hi": 0.9791141836077099,
+     "auroc_en_on_en": 0.9881803269084305,
+     "auroc_en_on_hi": 0.9885025484797001,
+     "gap_ratio_on_en": 0.7384345531463623
+    },
+    {
+     "layer": 21,
+     "cos_en_hi": 0.9264307022094727,
+     "cos_en_registered": 0.9830130338668823,
+     "auroc_hi_on_en": 0.9783818618548246,
+     "auroc_hi_on_hi": 0.9796707481399027,
+     "auroc_en_on_en": 0.9874919444607183,
+     "auroc_en_on_hi": 0.9876677016814107,
+     "gap_ratio_on_en": 0.7424213290214539
+    },
+    {
+     "layer": 22,
+     "cos_en_hi": 0.9313639402389526,
+     "cos_en_registered": 0.9838914275169373,
+     "auroc_hi_on_en": 0.9772247934852657,
+     "auroc_hi_on_hi": 0.9780157009783819,
+     "auroc_en_on_en": 0.987506590895776,
+     "auroc_en_on_hi": 0.9872868943699104,
+     "gap_ratio_on_en": 0.7191134691238403
+    },
+    {
+     "layer": 23,
+     "cos_en_hi": 0.9288613796234131,
+     "cos_en_registered": 0.9840542078018188,
+     "auroc_hi_on_en": 0.976961157654227,
+     "auroc_hi_on_hi": 0.9780303474134395,
+     "auroc_en_on_en": 0.9867156834026598,
+     "auroc_en_on_hi": 0.9869207334934677,
+     "gap_ratio_on_en": 0.6760965585708618
+    },
+    {
+     "layer": 24,
+     "cos_en_hi": 0.9063618779182434,
+     "cos_en_registered": 0.9814894199371338,
+     "auroc_hi_on_en": 0.9785869119456324,
+     "auroc_hi_on_hi": 0.9805495342433652,
+     "auroc_en_on_en": 0.9883853769992383,
+     "auroc_en_on_hi": 0.9889126486613158,
+     "gap_ratio_on_en": 0.6299259662628174
+    },
+    {
+     "layer": 25,
+     "cos_en_hi": 0.8864850997924805,
+     "cos_en_registered": 0.9801936149597168,
+     "auroc_hi_on_en": 0.9783818618548246,
+     "auroc_hi_on_hi": 0.980110141191634,
+     "auroc_en_on_en": 0.988253559083719,
+     "auroc_en_on_hi": 0.9887368914406234,
+     "gap_ratio_on_en": 0.6184121370315552
+    },
+    {
+     "layer": 26,
+     "cos_en_hi": 0.8651005029678345,
+     "cos_en_registered": 0.9776055812835693,
+     "auroc_hi_on_en": 0.9769465112191692,
+     "auroc_hi_on_hi": 0.9793631730036909,
+     "auroc_en_on_en": 0.9879899232526803,
+     "auroc_en_on_hi": 0.9884879020446423,
+     "gap_ratio_on_en": 0.5909612774848938
+    },
+    {
+     "layer": 27,
+     "cos_en_hi": 0.8483445644378662,
+     "cos_en_registered": 0.97666335105896,
+     "auroc_hi_on_en": 0.976155603726053,
+     "auroc_hi_on_hi": 0.9791141836077099,
+     "auroc_en_on_en": 0.9885611342199309,
+     "auroc_en_on_hi": 0.988956587966489,
+     "gap_ratio_on_en": 0.572101354598999
+    },
+    {
+     "layer": 28,
+     "cos_en_hi": 0.8070799112319946,
+     "cos_en_registered": 0.9744845628738403,
+     "auroc_hi_on_en": 0.9749692424863788,
+     "auroc_hi_on_hi": 0.9786015583806902,
+     "auroc_en_on_en": 0.9896596168492588,
+     "auroc_en_on_hi": 0.9898646669400668,
+     "gap_ratio_on_en": 0.5442044138908386
+    },
+    {
+     "layer": 29,
+     "cos_en_hi": 0.7531594038009644,
+     "cos_en_registered": 0.9739081859588623,
+     "auroc_hi_on_en": 0.9722303591305876,
+     "auroc_hi_on_hi": 0.97770812584217,
+     "auroc_en_on_en": 0.9894399203233933,
+     "auroc_en_on_hi": 0.9880485089929111,
+     "gap_ratio_on_en": 0.5512069463729858
+    },
+    {
+     "layer": 30,
+     "cos_en_hi": 0.6595669388771057,
+     "cos_en_registered": 0.9719468355178833,
+     "auroc_hi_on_en": 0.9688323861971996,
+     "auroc_hi_on_hi": 0.9742515671685512,
+     "auroc_en_on_en": 0.9886490128302771,
+     "auroc_en_on_hi": 0.9840500322221571,
+     "gap_ratio_on_en": 0.5731470584869385
+    },
+    {
+     "layer": 31,
+     "cos_en_hi": 0.6156753897666931,
+     "cos_en_registered": 0.969190776348114,
+     "auroc_hi_on_en": 0.9668551174644091,
+     "auroc_hi_on_hi": 0.9695061222098541,
+     "auroc_en_on_en": 0.9893666881481048,
+     "auroc_en_on_hi": 0.9838156892612339,
+     "gap_ratio_on_en": 0.6173961758613586
+    },
+    {
+     "layer": 32,
+     "cos_en_hi": 0.49223020672798157,
+     "cos_en_registered": 0.9668592214584351,
+     "auroc_hi_on_en": 0.9660056242310622,
+     "auroc_hi_on_hi": 0.9700187474368739,
+     "auroc_en_on_en": 0.9896303239791435,
+     "auroc_en_on_hi": 0.9834202355146757,
+     "gap_ratio_on_en": 0.5496678948402405
+    },
+    {
+     "layer": 33,
+     "cos_en_hi": 0.4450252056121826,
+     "cos_en_registered": 0.9645004272460938,
+     "auroc_hi_on_en": 0.9661520885816393,
+     "auroc_hi_on_hi": 0.9712490479817213,
+     "auroc_en_on_en": 0.990304059991798,
+     "auroc_en_on_hi": 0.9840793250922726,
+     "gap_ratio_on_en": 0.5038702487945557
+    },
+    {
+     "layer": 34,
+     "cos_en_hi": 0.3910311460494995,
+     "cos_en_registered": 0.9616065621376038,
+     "auroc_hi_on_en": 0.9742808600386665,
+     "auroc_hi_on_hi": 0.9744859101294745,
+     "auroc_en_on_en": 0.990655574433183,
+     "auroc_en_on_hi": 0.9860858866951784,
+     "gap_ratio_on_en": 0.4515540599822998
+    },
+    {
+     "layer": 35,
+     "cos_en_hi": 0.17175233364105225,
+     "cos_en_registered": 0.9589403867721558,
+     "auroc_hi_on_en": 0.7207950084949324,
+     "auroc_hi_on_hi": 0.9025133282559025,
+     "auroc_en_on_en": 0.9891030523170661,
+     "auroc_en_on_hi": 0.6362264924717324,
+     "gap_ratio_on_en": 0.24008257687091827
+    }
+   ]
+  },
+  "llama": {
+   "gate_layer": 10,
+   "layers": [
+    {
+     "layer": 0,
+     "cos_en_hi": 0.5097799301147461,
+     "cos_en_registered": 0.6304616332054138,
+     "auroc_hi_on_en": 0.6633516901986056,
+     "auroc_hi_on_hi": 0.6898763840881129,
+     "auroc_en_on_en": 0.8188968305114536,
+     "auroc_en_on_hi": 0.8178422871872986,
+     "gap_ratio_on_en": 0.28561413288116455
+    },
+    {
+     "layer": 1,
+     "cos_en_hi": 0.5784173011779785,
+     "cos_en_registered": 0.7377731204032898,
+     "auroc_hi_on_en": 0.7253207569277638,
+     "auroc_hi_on_hi": 0.7958872810357959,
+     "auroc_en_on_en": 0.8791376179038022,
+     "auroc_en_on_hi": 0.8610199777374187,
+     "gap_ratio_on_en": 0.30563345551490784
+    },
+    {
+     "layer": 2,
+     "cos_en_hi": 0.5469973087310791,
+     "cos_en_registered": 0.7893592119216919,
+     "auroc_hi_on_en": 0.7274884293163044,
+     "auroc_hi_on_hi": 0.8020973695002637,
+     "auroc_en_on_en": 0.8958199074345304,
+     "auroc_en_on_hi": 0.8973577831155897,
+     "gap_ratio_on_en": 0.2778995931148529
+    },
+    {
+     "layer": 3,
+     "cos_en_hi": 0.6062515377998352,
+     "cos_en_registered": 0.8068761825561523,
+     "auroc_hi_on_en": 0.791683754174234,
+     "auroc_hi_on_hi": 0.8581053371609351,
+     "auroc_en_on_en": 0.9254642919913293,
+     "auroc_en_on_hi": 0.9377380045696877,
+     "gap_ratio_on_en": 0.38077405095100403
+    },
+    {
+     "layer": 4,
+     "cos_en_hi": 0.6599248647689819,
+     "cos_en_registered": 0.842602014541626,
+     "auroc_hi_on_en": 0.917086531138321,
+     "auroc_hi_on_hi": 0.9244829808424629,
+     "auroc_en_on_en": 0.9763020680766301,
+     "auroc_en_on_hi": 0.9720399554748375,
+     "gap_ratio_on_en": 0.4599267244338989
+    },
+    {
+     "layer": 5,
+     "cos_en_hi": 0.6862130165100098,
+     "cos_en_registered": 0.826751172542572,
+     "auroc_hi_on_en": 0.9065118050266565,
+     "auroc_hi_on_hi": 0.9222713691487492,
+     "auroc_en_on_en": 0.9776934794071123,
+     "auroc_en_on_hi": 0.9719667232995489,
+     "gap_ratio_on_en": 0.45315542817115784
+    },
+    {
+     "layer": 6,
+     "cos_en_hi": 0.7208128571510315,
+     "cos_en_registered": 0.8385387659072876,
+     "auroc_hi_on_en": 0.9411945632433065,
+     "auroc_hi_on_hi": 0.9407112308864023,
+     "auroc_en_on_en": 0.984958111195735,
+     "auroc_en_on_hi": 0.9770490362645732,
+     "gap_ratio_on_en": 0.4308776259422302
+    },
+    {
+     "layer": 7,
+     "cos_en_hi": 0.7504525184631348,
+     "cos_en_registered": 0.8373588919639587,
+     "auroc_hi_on_en": 0.9697404651707774,
+     "auroc_hi_on_hi": 0.9633985587907903,
+     "auroc_en_on_en": 0.9899378991153553,
+     "auroc_en_on_hi": 0.9830687210732908,
+     "gap_ratio_on_en": 0.422618567943573
+    },
+    {
+     "layer": 8,
+     "cos_en_hi": 0.6993224024772644,
+     "cos_en_registered": 0.8859833478927612,
+     "auroc_hi_on_en": 0.9804323627629035,
+     "auroc_hi_on_hi": 0.9681293573144296,
+     "auroc_en_on_en": 0.993599507879782,
+     "auroc_en_on_hi": 0.9897035561544321,
+     "gap_ratio_on_en": 0.34914058446884155
+    },
+    {
+     "layer": 9,
+     "cos_en_hi": 0.6321580410003662,
+     "cos_en_registered": 0.8914791941642761,
+     "auroc_hi_on_en": 0.9774005507059582,
+     "auroc_hi_on_hi": 0.9792460015232293,
+     "auroc_en_on_en": 0.9939803151912825,
+     "auroc_en_on_hi": 0.9921495108090691,
+     "gap_ratio_on_en": 0.27224814891815186
+    },
+    {
+     "layer": 10,
+     "cos_en_hi": 0.710869550704956,
+     "cos_en_registered": 0.9301694631576538,
+     "auroc_hi_on_en": 0.9835227605600797,
+     "auroc_hi_on_hi": 0.9880631554279689,
+     "auroc_en_on_en": 0.9970121272482277,
+     "auroc_en_on_hi": 0.9965287948913234,
+     "gap_ratio_on_en": 0.28968048095703125
+    },
+    {
+     "layer": 11,
+     "cos_en_hi": 0.7506313323974609,
+     "cos_en_registered": 0.9487212300300598,
+     "auroc_hi_on_en": 0.9806374128537114,
+     "auroc_hi_on_hi": 0.9855000292928701,
+     "auroc_en_on_en": 0.9957671802683227,
+     "auroc_en_on_hi": 0.9951373835608412,
+     "gap_ratio_on_en": 0.30491629242897034
+    },
+    {
+     "layer": 12,
+     "cos_en_hi": 0.8005246520042419,
+     "cos_en_registered": 0.9593299031257629,
+     "auroc_hi_on_en": 0.9768293397387076,
+     "auroc_hi_on_hi": 0.9792899408284024,
+     "auroc_en_on_en": 0.9938338508407054,
+     "auroc_en_on_hi": 0.992852539691839,
+     "gap_ratio_on_en": 0.40714991092681885
+    },
+    {
+     "layer": 13,
+     "cos_en_hi": 0.8216444253921509,
+     "cos_en_registered": 0.9609560966491699,
+     "auroc_hi_on_en": 0.9788212549065557,
+     "auroc_hi_on_hi": 0.9822338742750014,
+     "auroc_en_on_en": 0.9939949616263402,
+     "auroc_en_on_hi": 0.992999004042416,
+     "gap_ratio_on_en": 0.5091159343719482
+    },
+    {
+     "layer": 14,
+     "cos_en_hi": 0.8231348991394043,
+     "cos_en_registered": 0.9669761061668396,
+     "auroc_hi_on_en": 0.9763167145116879,
+     "auroc_hi_on_hi": 0.9804030698927881,
+     "auroc_en_on_en": 0.9933651649188587,
+     "auroc_en_on_hi": 0.9924424395102233,
+     "gap_ratio_on_en": 0.5578092932701111
+    },
+    {
+     "layer": 15,
+     "cos_en_hi": 0.8312214612960815,
+     "cos_en_registered": 0.9736423492431641,
+     "auroc_hi_on_en": 0.9754232819731677,
+     "auroc_hi_on_hi": 0.9783525689847091,
+     "auroc_en_on_en": 0.9929550647372429,
+     "auroc_en_on_hi": 0.9917979963676841,
+     "gap_ratio_on_en": 0.6427009701728821
+    },
+    {
+     "layer": 16,
+     "cos_en_hi": 0.8393709063529968,
+     "cos_en_registered": 0.9796125888824463,
+     "auroc_hi_on_en": 0.9739879313375125,
+     "auroc_hi_on_hi": 0.977957115238151,
+     "auroc_en_on_en": 0.9924863788153964,
+     "auroc_en_on_hi": 0.9928232468217236,
+     "gap_ratio_on_en": 0.6221146583557129
+    },
+    {
+     "layer": 17,
+     "cos_en_hi": 0.8081676959991455,
+     "cos_en_registered": 0.9799513816833496,
+     "auroc_hi_on_en": 0.9713808658972406,
+     "auroc_hi_on_hi": 0.9773859042709004,
+     "auroc_en_on_en": 0.9917687034975687,
+     "auroc_en_on_hi": 0.9930136504774738,
+     "gap_ratio_on_en": 0.5783498287200928
+    },
+    {
+     "layer": 18,
+     "cos_en_hi": 0.7897693514823914,
+     "cos_en_registered": 0.9796832799911499,
+     "auroc_hi_on_en": 0.9707364227547015,
+     "auroc_hi_on_hi": 0.9774444900111313,
+     "auroc_en_on_en": 0.9923252680297615,
+     "auroc_en_on_hi": 0.9933505184838011,
+     "gap_ratio_on_en": 0.5739519596099854
+    },
+    {
+     "layer": 19,
+     "cos_en_hi": 0.7673864364624023,
+     "cos_en_registered": 0.9811194539070129,
+     "auroc_hi_on_en": 0.9672945105161403,
+     "auroc_hi_on_hi": 0.9758333821547835,
+     "auroc_en_on_en": 0.9924863788153964,
+     "auroc_en_on_hi": 0.9931308219579355,
+     "gap_ratio_on_en": 0.5255712270736694
+    },
+    {
+     "layer": 20,
+     "cos_en_hi": 0.7083550691604614,
+     "cos_en_registered": 0.9809263348579407,
+     "auroc_hi_on_en": 0.965815220575312,
+     "auroc_hi_on_hi": 0.9743540922139551,
+     "auroc_en_on_en": 0.9929697111723007,
+     "auroc_en_on_hi": 0.9936288007498975,
+     "gap_ratio_on_en": 0.4664473533630371
+    },
+    {
+     "layer": 21,
+     "cos_en_hi": 0.6741058826446533,
+     "cos_en_registered": 0.9817475080490112,
+     "auroc_hi_on_en": 0.964965727341965,
+     "auroc_hi_on_hi": 0.9753354033628215,
+     "auroc_en_on_en": 0.9922959751596462,
+     "auroc_en_on_hi": 0.9925889038608002,
+     "gap_ratio_on_en": 0.4350115954875946
+    },
+    {
+     "layer": 22,
+     "cos_en_hi": 0.6246825456619263,
+     "cos_en_registered": 0.9823555946350098,
+     "auroc_hi_on_en": 0.9531460542503954,
+     "auroc_hi_on_hi": 0.9687005682816803,
+     "auroc_en_on_en": 0.9924131466401078,
+     "auroc_en_on_hi": 0.9919151678481457,
+     "gap_ratio_on_en": 0.44432806968688965
+    },
+    {
+     "layer": 23,
+     "cos_en_hi": 0.6319893598556519,
+     "cos_en_registered": 0.9822695851325989,
+     "auroc_hi_on_en": 0.9436991036381744,
+     "auroc_hi_on_hi": 0.963266740875271,
+     "auroc_en_on_en": 0.9924863788153964,
+     "auroc_en_on_hi": 0.9911242603550295,
+     "gap_ratio_on_en": 0.4715465009212494
+    },
+    {
+     "layer": 24,
+     "cos_en_hi": 0.5811601877212524,
+     "cos_en_registered": 0.9814181327819824,
+     "auroc_hi_on_en": 0.9372400257777257,
+     "auroc_hi_on_hi": 0.9580086706895542,
+     "auroc_en_on_en": 0.9922080965492999,
+     "auroc_en_on_hi": 0.990758099478587,
+     "gap_ratio_on_en": 0.4810696840286255
+    },
+    {
+     "layer": 25,
+     "cos_en_hi": 0.5676839351654053,
+     "cos_en_registered": 0.9818084239959717,
+     "auroc_hi_on_en": 0.9315718554103931,
+     "auroc_hi_on_hi": 0.9549622121975511,
+     "auroc_en_on_en": 0.992706075341262,
+     "auroc_en_on_hi": 0.9905969886929521,
+     "gap_ratio_on_en": 0.4889659881591797
+    },
+    {
+     "layer": 26,
+     "cos_en_hi": 0.5528249740600586,
+     "cos_en_registered": 0.9839692115783691,
+     "auroc_hi_on_en": 0.9302829691253149,
+     "auroc_hi_on_hi": 0.9560021090866483,
+     "auroc_en_on_en": 0.99239850020505,
+     "auroc_en_on_hi": 0.9906995137383561,
+     "gap_ratio_on_en": 0.4492504596710205
+    },
+    {
+     "layer": 27,
+     "cos_en_hi": 0.4932764768600464,
+     "cos_en_registered": 0.9835512042045593,
+     "auroc_hi_on_en": 0.929374890151737,
+     "auroc_hi_on_hi": 0.9557970589958404,
+     "auroc_en_on_en": 0.9922666822895307,
+     "auroc_en_on_hi": 0.9910803210498564,
+     "gap_ratio_on_en": 0.4242410659790039
+    },
+    {
+     "layer": 28,
+     "cos_en_hi": 0.4598144292831421,
+     "cos_en_registered": 0.9826541543006897,
+     "auroc_hi_on_en": 0.9301511512097955,
+     "auroc_hi_on_hi": 0.9557531196906673,
+     "auroc_en_on_en": 0.9931601148280509,
+     "auroc_en_on_hi": 0.9920469857636651,
+     "gap_ratio_on_en": 0.40460485219955444
+    },
+    {
+     "layer": 29,
+     "cos_en_hi": 0.42851710319519043,
+     "cos_en_registered": 0.9823387265205383,
+     "auroc_hi_on_en": 0.9375329544788799,
+     "auroc_hi_on_hi": 0.9605278575194798,
+     "auroc_en_on_en": 0.9941560724119749,
+     "auroc_en_on_hi": 0.9928232468217236,
+     "gap_ratio_on_en": 0.3683556914329529
+    },
+    {
+     "layer": 30,
+     "cos_en_hi": 0.3230746388435364,
+     "cos_en_registered": 0.9803574085235596,
+     "auroc_hi_on_en": 0.9460864725525807,
+     "auroc_hi_on_hi": 0.9638379518425215,
+     "auroc_en_on_en": 0.9940828402366864,
+     "auroc_en_on_hi": 0.992003046458492,
+     "gap_ratio_on_en": 0.2932201027870178
+    },
+    {
+     "layer": 31,
+     "cos_en_hi": 0.24639132618904114,
+     "cos_en_registered": 0.9752179384231567,
+     "auroc_hi_on_en": 0.9420294100415959,
+     "auroc_hi_on_hi": 0.9571738238912648,
+     "auroc_en_on_en": 0.9925742574257426,
+     "auroc_en_on_hi": 0.9908606245239908,
+     "gap_ratio_on_en": 0.24787546694278717
+    }
+   ]
+  }
+ },
+ "note": "exploratory, added after the registered studies; directions fitted on development pairs"
+}

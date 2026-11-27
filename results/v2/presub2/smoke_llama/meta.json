@@ -1,0 +1,18 @@
+{
+ "model": {
+  "name": "meta-llama/Llama-3.1-8B-Instruct",
+  "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "layers": 32
+ },
+ "smoke": true,
+ "counts": {
+  "en_sys": 12,
+  "sample": 12,
+  "dirs": 48
+ },
+ "sampling": {
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "seed": 20261127
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "model": {
+  "name": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "layers": 36
+ },
+ "smoke": false,
+ "counts": {
+  "en_sys": 573,
+  "style": 1146,
+  "sample": 808,
+  "dirs": 2290
+ },
+ "style_rand0_matches_first_batch": true,
+ "sampling": {
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "seed": 20261127
+ }
+}
