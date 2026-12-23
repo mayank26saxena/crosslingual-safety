@@ -1,4 +1,4 @@
-# Beyond refusal rates: cross-lingual hedging, compliance and the limits of steering in Hindi
+# Not All Safety Failures Are Alike: Dissecting Cross-Lingual Refusal Behavior
 
 Why do open chat models refuse harmful requests less often in Hindi than in English, and can a targeted change to the model's activations
 close that gap without causing over-refusal or harming general ability?
@@ -8,8 +8,8 @@ high-resource comparison and Bengali held out for confirmation. The steering and
 studies of the internal directions were registered as exploratory, and the same-item and per-layer statistics were added afterwards.
 Settings were tuned on development items and tested once on held-out items, and every deviation is recorded in a dated addendum.
 
-**Status (2026-11-24):** all experiments are complete. The paper is in `docs/paper/latex/` (PDF: `beyond-refusal-rates.pdf`; an arXiv
-link will be added here), and the plain-language blog post is at <https://mayank26saxena.github.io/blog/cross-lingual-safety-gap/>.
+**Status (2026-12-23):** all experiments are complete. The paper is in `docs/paper/latex/` (PDF: `not-all-safety-failures-are-alike.pdf`) and on
+arXiv at <https://arxiv.org/abs/2612.35721>, and the plain-language blog post is at <https://mayank26saxena.github.io/blog/cross-lingual-safety-gap/>.
 
 ## Findings (held-out, 404 harmful and 169 harmless pairs)
 
@@ -63,9 +63,9 @@ pip install uv && uv venv --python 3.12 && uv pip install -r pyproject.toml
 
 ## Citing
 
-Until the arXiv version is posted, please cite the blog post and this repository.
+Please cite the paper:
 
-> Saxena, M. (2026). *Beyond refusal rates: cross-lingual hedging, compliance, and the limits of steering.* Blog post: https://mayank26saxena.github.io/blog/cross-lingual-safety-gap/
+> Saxena, M. (2026). *Not All Safety Failures Are Alike: Dissecting Cross-Lingual Refusal Behavior.* arXiv:2612.35721. https://arxiv.org/abs/2612.35721
 
 ## Handling of harmful content
 
